@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChopTray — Fresh Meals, Delivery &amp; Kitchen OS | Lagos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ZEVRIONIS Demo Top Bar -->
+  <div class="demo-banner">
+    <span>FOOD VENDOR PLATFORM DEMO · Built by <strong>ZEVRIONIS</strong></span>
+    <div class="demo-banner-actions">
+      <button type="button" id="openOwnerModalBtn" class="owner-access-btn">🔒 Owner Dashboard</button>
+      <a href="https://wa.me/message/5ZYHBNJBEVUPJ1" target="_blank" rel="noopener">Build Yours ↗</a>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <a href="#" class="brand">
+      <span class="brand-icon">🍱</span>
+      <div>
+        <strong>ChopTray</strong>
+        <small>Lagos • Fresh Daily</small>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="#menu">Menu</a>
+      <a href="#delivery">Delivery Zones</a>
+      <a href="#location">Location &amp; Contact</a>
+    </nav>
+
+    <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Open cart">
+      <span>🛒 Cart</span>
+      <span class="cart-badge" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="pill">OPEN TODAY · 9:00 AM – 10:00 PM</span>
+      <h1>Authentic Nigerian Meals, Cooked Fresh &amp; Delivered Fast.</h1>
+      <p>
+        Order smoky party jollof, peppered grills, and hearty trays for instant Lagos dispatch
+        or insulated nationwide express shipping.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Order From Menu ↓</a>
+        <a href="#location" class="btn-secondary">Find Our Kitchen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Menu Section -->
+  <section id="menu" class="section">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">FRESH OFF THE STOVE</span>
+        <h2>Today's Menu</h2>
+      </div>
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab-btn active" data-cat="All">All Dishes</button>
+        <button class="tab-btn" data-cat="Rice & Mains">Rice &amp; Mains</button>
+        <button class="tab-btn" data-cat="Grills & Sides">Grills &amp; Sides</button>
+        <button class="tab-btn" data-cat="Drinks">Drinks</button>
+      </div>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+
+  <!-- Shipping & Distance Delivery Info -->
+  <section id="delivery" class="section delivery-section">
+    <div class="section-head centered">
+      <span class="eyebrow">LOCAL &amp; LONG-DISTANCE SHIPPING</span>
+      <h2>We Deliver Near &amp; Far</h2>
+      <p>Select your location inside the cart for automatic delivery or interstate cold-pack shipping calculation.</p>
+    </div>
+
+    <div class="zones-grid">
+      <article class="zone-card">
+        <span class="zone-tag">EXPRESS DISPATCH</span>
+        <h3>Lekki, VI &amp; Ikoyi</h3>
+        <p>Hot dispatch riders within 35–50 minutes of order confirmation.</p>
+        <strong>₦2,000 Delivery</strong>
+      </article>
+
+      <article class="zone-card">
+        <span class="zone-tag">SAME-DAY LAGOS</span>
+        <h3>Ikeja, Yaba &amp; Mainland</h3>
+        <p>Insulated thermal bag delivery across Lagos Mainland within 60–90 mins.</p>
+        <strong>₦3,500 Delivery</strong>
+      </article>
+
+      <article class="zone-card featured-zone">
+        <span class="zone-tag">FAR-AWAY SHIPPING</span>
+        <h3>Abuja, PH &amp; Interstate</h3>
+        <p>Vacuum-sealed, chilled food trays shipped via next-day air or interstate cargo.</p>
+        <strong>₦7,500 Cold-Pack Shipping</strong>
+      </article>
+    </div>
+  </section>
+
+  <!-- Google Map & Contact Details -->
+  <section id="location" class="section">
+    <div class="location-grid">
+      <div class="contact-box">
+        <span class="eyebrow">VISIT OR REACH US</span>
+        <h2>Kitchen Address &amp; Contact</h2>
+        <p class="contact-intro">Walk-in pickup, bulk event trays, and daily delivery enquiries.</p>
+
+        <div class="info-item">
+          <strong>📍 Kitchen Address</strong>
+          <p>Plot 14, Admiralty Way, Lekki Phase 1, Lagos, Nigeria</p>
+        </div>
+
+        <div class="info-item">
+          <strong>📞 Phone &amp; WhatsApp Orders</strong>
+          <p><a href="https://wa.me/2348140987265" target="_blank" rel="noopener">+234 814 098 7265</a></p>
+        </div>
+
+        <div class="info-item">
+          <strong>✉️ Email Enquiries</strong>
+          <p><a href="mailto:zevrionis@gmail.com">zevrionis@gmail.com</a></p>
+        </div>
+
+        <div class="info-item">
+          <strong>🕒 Opening Hours</strong>
+          <p>Monday – Sunday: 9:00 AM – 10:00 PM</p>
+        </div>
+      </div>
+
+      <div class="map-frame">
+        <iframe
+          title="ChopTray Kitchen Location Map"
+          src="https://www.google.com/maps?q=Admiralty%20Way%20Lekki%20Phase%201%20Lagos&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 ChopTray · Built by <strong>ZEVRIONIS</strong> (<a href="mailto:zevrionis@gmail.com">zevrionis@gmail.com</a>)</p>
+  </footer>
+
+  <!-- Slide-Over Customer Cart Drawer -->
+  <div class="drawer-backdrop" id="cartDrawer" hidden>
+    <aside class="cart-drawer">
+      <div class="drawer-head">
+        <h3>Your ChopTray Order</h3>
+        <button type="button" class="close-btn" id="closeCartBtn">×</button>
+      </div>
+
+      <div class="cart-items" id="cartItemsContainer"></div>
+
+      <form class="checkout-box" id="checkoutForm">
+        <label>Your Name
+          <input type="text" id="orderCustomerName" placeholder="e.g., Tunde Bakare" required />
+        </label>
+
+        <label>Delivery / Shipping Zone
+          <select id="deliveryZoneSelect">
+            <option value="2000" data-label="Lekki / VI / Ikoyi (₦2,000)">Lekki / VI / Ikoyi — ₦2,000</option>
+            <option value="3500" data-label="Lagos Mainland (₦3,500)">Lagos Mainland — ₦3,500</option>
+            <option value="5000" data-label="Ajah / Sangotedo / Epe (₦5,000)">Ajah / Sangotedo — ₦5,000</option>
+            <option value="7500" data-label="Far-Away / Interstate Cold-Pack Shipping (₦7,500)">Far-Away / Interstate Shipping — ₦7,500</option>
+          </select>
+        </label>
+
+        <label>Delivery Address &amp; Landmark
+          <input type="text" id="orderAddress" placeholder="Street address, estate, or interstate city" required />
+        </label>
+
+        <div class="totals">
+          <div><span>Subtotal</span><strong id="cartSubtotal">₦0</strong></div>
+          <div><span>Delivery / Shipping</span><strong id="cartDeliveryFee">₦2,000</strong></div>
+          <div class="grand-total"><span>Total</span><strong id="cartGrandTotal">₦0</strong></div>
+        </div>
+
+        <button type="submit" class="btn-whatsapp full">Place Order on WhatsApp →</button>
+      </form>
+    </aside>
+  </div>
+
+  <!-- OWNER-ONLY LOGIN & DASHBOARD MODAL -->
+  <div class="modal-backdrop" id="ownerModal" hidden>
+    <div class="owner-modal">
+      <div class="drawer-head">
+        <h3>🔒 ChopTray Owner Portal</h3>
+        <button type="button" class="close-btn" id="closeOwnerBtn">×</button>
+      </div>
+
+      <!-- Step 1: PIN Gate -->
+      <div id="ownerLoginGate" class="pin-gate">
+        <p>Restricted area. Enter your owner PIN to access sales analytics, customer orders, and menu controls.</p>
+        <p class="pin-hint">Demo PIN: <strong>1234</strong></p>
+        <form id="ownerPinForm" class="pin-form">
+          <input type="password" id="ownerPinInput" maxlength="6" placeholder="Enter PIN (1234)" required />
+          <button type="submit" class="btn-primary">Unlock Dashboard</button>
+        </form>
+        <p id="pinError" class="error-text"></p>
+      </div>
+
+      <!-- Step 2: Unlocked Owner Workspace -->
+      <div id="ownerWorkspace" hidden>
+        <div class="owner-tabs">
+          <button type="button" class="owner-tab active" data-otab="analytics">📊 Sales Analytics</button>
+          <button type="button" class="owner-tab" data-otab="orders">🧾 Customer Orders</button>
+          <button type="button" class="owner-tab" data-otab="menuManage">🍱 Edit Menu &amp; Photos</button>
+          <div class="owner-utility-btns">
+            <button type="button" id="resetChopTrayBtn" class="reset-btn">Reset Demo</button>
+            <button type="button" id="lockOwnerBtn" class="lock-btn">Lock</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Sales Analytics (Owner Only) -->
+        <div class="owner-panel" id="panel-analytics">
+          <div class="analytics-kpis">
+            <div class="a-kpi">
+              <span>TOTAL REVENUE</span>
+              <strong id="statRevenue">₦0</strong>
+            </div>
+            <div class="a-kpi">
+              <span>TOTAL ORDERS</span>
+              <strong id="statOrders">0</strong>
+            </div>
+            <div class="a-kpi">
+              <span>AVG. ORDER VALUE</span>
+              <strong id="statAvg">₦0</strong>
+            </div>
+            <div class="a-kpi">
+              <span>TOP DISH</span>
+              <strong id="statTopDish">—</strong>
+            </div>
+          </div>
+
+          <div class="chart-box">
+            <h4>Sales Breakdown by Category</h4>
+            <div id="categoryBars" class="bars-wrap"></div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Incoming Orders -->
+        <div class="owner-panel" id="panel-orders" hidden>
+          <div id="ownerOrdersList" class="orders-list"></div>
+        </div>
+
+        <!-- Tab 3: Edit / Add Food, Prices & Photos -->
+        <div class="owner-panel" id="panel-menuManage" hidden>
+          <form id="addDishForm" class="add-dish-form">
+            <h4 id="dishFormTitle">Add New Dish to Menu</h4>
+            <input type="hidden" id="editDishId" />
+            <div class="form-grid-2">
+              <label>Food Name
+                <input type="text" id="dishName" placeholder="e.g., Special Fried Rice & Turkey" required />
+              </label>
+              <label>Price (₦)
+                <input type="number" id="dishPrice" min="500" step="100" placeholder="5500" required />
+              </label>
+            </div>
+
+            <div class="form-grid-2">
+              <label>Category
+                <select id="dishCategory">
+                  <option value="Rice & Mains">Rice &amp; Mains</option>
+                  <option value="Grills & Sides">Grills &amp; Sides</option>
+                  <option value="Drinks">Drinks</option>
+                </select>
+              </label>
+              <label>Food Photo URL (or upload below)
+                <input type="url" id="dishImageUrl" placeholder="https://..." />
+              </label>
+            </div>
+
+            <label>Or Upload Photo From Device (Auto-Compressed)
+              <input type="file" id="dishImageFile" accept="image/*" />
+            </label>
+
+            <label>Short Description
+              <input type="text" id="dishDesc" placeholder="Smoky basmati jollof served with grilled peppered turkey & plantain" required />
+            </label>
+
+            <div class="form-btns">
+              <button type="submit" class="btn-primary" id="saveDishBtn">Save Dish to Menu</button>
+              <button type="button" class="btn-secondary" id="cancelEditBtn" hidden>Cancel Edit</button>
+            </div>
+          </form>
+
+          <div class="manage-list" id="ownerMenuList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
